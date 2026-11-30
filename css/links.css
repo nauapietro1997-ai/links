@@ -142,26 +142,6 @@ h1 {
   transition: background-color 220ms ease;
 }
 
-.sorteio {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  align-content: center;
-  justify-content: space-between;
-  gap: 0 16px;
-  min-height: 60px;
-  margin-top: 12px;
-  padding: 12px 20px;
-  border-radius: 12px;
-  background: var(--noite-2);
-  transition:
-    transform 140ms var(--saida),
-    background-color 220ms ease;
-}
-.sorteio strong {
-  font-weight: 800;
-}
-.sorteio span,
 li span {
   color: var(--tinta-2);
   font-size: 0.9375rem;
@@ -209,8 +189,7 @@ footer p {
   margin: 0;
 }
 
-a.mapa:active,
-a.sorteio:active {
+a.mapa:active {
   transform: scale(0.98);
 }
 li a:active {
@@ -222,9 +201,6 @@ li a:active {
   }
   .mapa:hover b {
     background: var(--noite-2);
-  }
-  .sorteio:hover {
-    background: #3a2166;
   }
   li a:hover strong {
     text-decoration: underline;
@@ -273,9 +249,6 @@ li a:active {
   .mapa {
     padding: 24px 28px 28px;
   }
-  .sorteio {
-    padding-inline: 28px;
-  }
   ul {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -299,8 +272,7 @@ li a:active {
     transition: none !important;
   }
   a.mapa:hover,
-  a.mapa:active,
-  a.sorteio:active {
+  a.mapa:active {
     transform: none;
   }
 }
